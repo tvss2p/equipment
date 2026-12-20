@@ -310,6 +310,14 @@ function upsertByRank(serverList, clientList) {
       byId[item.id] = item;
       return;
     }
+    // 次回買い物日・締切日(__meta__)は、更新時刻(mt)が新しい方を採用する。
+    // 古い値を持ったままの別端末の保存で、入力したばかりの日付が戻るのを防ぐ。
+    if (item.id === '__meta__') {
+      if ((Number(item.mt) || 0) >= (Number(existing.mt) || 0)) {
+        byId[item.id] = item;
+      }
+      return;
+    }
     const existingRank = RANK[existing.status] != null ? RANK[existing.status] : 0;
     const incomingRank = RANK[item.status] != null ? RANK[item.status] : 0;
     if (incomingRank >= existingRank) {
