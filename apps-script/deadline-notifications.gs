@@ -26,7 +26,7 @@ const ONESIGNAL_APP_ID = 'cd25ba1b-2e6f-4585-8dc3-5c6203d36a24';
 const EQUIPMENT_SITE_URL = 'https://tvss2p.github.io/equipment/';
 
 // 同期 Web アプリ（在庫データの保存先）。アプリ本体と同じ値。
-const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxcWVi6_bxTTNt9ZFEe_jLFrfoDTvJI24hqxk6j4HnkREa_0CFXc_2jc6q_k8Chxo2hLA/exec';
+const SYNC_URL = 'https://script.google.com/macros/s/AKfycbzUYO3tli9r6STanMbAcQ_66eCNj3QRFE6ZS5xFhCxEFy7Nam-4s51GLmJTKkcHOFCVNw/exec';
 const SYNC_TOKEN = 'bihin-sync-7f3a9c2e';
 
 // 通知のタイミングと文面（締切2日前と前日）。
